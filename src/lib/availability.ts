@@ -20,7 +20,11 @@ export interface AvailabilityInput {
 export function checkAvailability(input: AvailabilityInput): AvailabilityResult {
   const v = validateInput(input.startRaw, input.durationRaw, input.now);
   if (!v.ok) {
-    return { available: false, reasonCode: v.reasonCode, message: MESSAGES[v.reasonCode] };
+    return {
+      available: false,
+      reasonCode: v.reasonCode,
+      message: v.message ?? MESSAGES[v.reasonCode],
+    };
   }
 
   if (input.blocked) {
