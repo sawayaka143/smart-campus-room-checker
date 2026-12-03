@@ -39,6 +39,7 @@ export const MESSAGES = {
   INVALID_START: "Enter a start date and time.",
   START_IN_PAST: "Start time must be in the future.",
   INVALID_DURATION: "Duration must be a whole number from 1 to 120 minutes.",
+  DURATION_TOO_LONG: "Duration exceeds the 120-minute maximum. Enter 1 to 120 minutes.",
   ROOM_BLOCKED: `Unavailable: ${ROOM.name} is blocked.`,
 } as const;
 
