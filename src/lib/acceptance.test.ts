@@ -48,7 +48,7 @@ describe("shared acceptance tests", () => {
     expect(run("2026-12-15T10:30", "121")).toEqual({
       available: false,
       reasonCode: "INVALID_DURATION",
-      message: "Duration must be a whole number from 1 to 120 minutes.",
+      message: "Duration exceeds the 120-minute maximum. Enter 1 to 120 minutes.",
     });
   });
 
@@ -139,5 +139,20 @@ describe("edge cases", () => {
   it("markup in input is not echoed into the message", () => {
     const r = run("<script>alert(1)</script>", "60");
     expect(r.message).toBe("Enter a start date and time.");
+  });
+
+  it("regression (#2): duration > 120 gives specific over-limit feedback without altering bookings", () => {
+    const overLimit = run("2026-12-15T10:30", "121");
+    const upperBound = run("2026-12-15T10:00", "120");
+    const zeroDuration = run("2026-12-15T10:30", "0");
+
+    expect(overLimit).toEqual({
+      available: false,
+      reasonCode: "INVALID_DURATION",
+      message: "Duration exceeds the 120-minute maximum. Enter 1 to 120 minutes.",
+    });
+    expect(overLimit.message).not.toBe(zeroDuration.message);
+    expect(upperBound.available).toBe(true);
+    expect(JSON.stringify(BOOKINGS)).toBe(SNAPSHOT);
   });
 });
