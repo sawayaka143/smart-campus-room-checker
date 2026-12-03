@@ -1,0 +1,30 @@
+To: kibo.kz.contact.01@gmail.com
+Subject: AI-Driven Software Engineering Practice #13, Yeskenov Aldiyar, 24B031763
+
+Dear Mr. Aldamuratov,
+
+Please find my work for Practice #13 (Set up Git, issue tracking, and code review) attached.
+
+Student: Yeskenov Aldiyar, ID 24B031763, group Thursday, 9:00-12:00
+AI tool: Antigravity IDE (version 2.37.0), model Gemini 4 Hydrogen (Medium) for initial build and Gemini 4 Hydrogen (High) for verification and finalization. Second read-only reviewer: Antigravity research subagent (read-only).
+
+Group members:
+- 24B031763, Yeskenov Aldiyar, Author (repository setup, Issues #1 and #2, branch fix/duration-feedback, commits 730bb71 and 9247e4a, PR #3)
+- Independent human reviewer: None assigned (individual work, PR #3 left OPEN / NO MERGE per review gate rules)
+
+Submission details:
+1. Repository: https://github.com/sawayaka143/smart-campus-room-checker
+   - Baseline commit (main): f6e807a80cb458ac74983d4b8a4668064730722f
+   - Feature branch (fix/duration-feedback) latest commit: 9247e4aecffe2ec6b39d6a182c065a4cc32c7604
+   - Report and screenshots also archived in `docs/` on `main`.
+2. Issues:
+   - Issue #1: https://github.com/sawayaka143/smart-campus-room-checker/issues/1
+   - Issue #2: https://github.com/sawayaka143/smart-campus-room-checker/issues/2
+3. Pull Request:
+   - PR #3: https://github.com/sawayaka143/smart-campus-room-checker/pull/3 (Open, awaiting independent human review. Not self-approved or merged.)
+4. Test table, AI review log, background-agent safeguards plan, screenshots, and reflection: included in Practice13_Yeskenov_Aldiyar.pdf.
+
+Attached: Practice13_Yeskenov_Aldiyar.pdf
+
+Best regards,
+Yeskenov Aldiyar
